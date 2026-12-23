@@ -1,334 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kinetix Works | Engineering That Gets Built</title>
-    <meta name="description" content="We design and deliver industrial food systems that move from concept to commissioning. Fast delivery, complete engineering under one firm.">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Barlow+Condensed:wght@400;600;700;900&display=swap" rel="stylesheet">
-    
-    <!-- Turnstile -->
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetix Works | Ingeniería que se construye</title><meta name="description" content="Diseñamos, fabricamos y ponemos en marcha sistemas industriales para alimentos: desde una máquina hasta la planta completa."><meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://kinetixworks.com/"><link rel="alternate" hreflang="es" href="https://kinetixworks.com/"><link rel="alternate" hreflang="en" href="https://kinetixworks.com/en/"><link rel="alternate" hreflang="x-default" href="https://kinetixworks.com/">
+<meta property="og:type" content="website"><meta property="og:title" content="Kinetix Works | Ingeniería que se construye"><meta property="og:description" content="Diseñamos, fabricamos y ponemos en marcha sistemas industriales para alimentos: desde una máquina hasta la planta completa."><meta property="og:url" content="https://kinetixworks.com/"><meta property="og:image" content="https://kinetixworks.com/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="estilos.css?v=a734d131"><script>{const d=document.documentElement;d.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('pide-quieto');let v;try{v=localStorage.getItem('animar')}catch{}if(v!=='1')d.classList.add('quieto')}}</script>
+<script type="module" src="js/main.js?v=a734d131"></script>
 </head>
 <body>
-
-    <!-- Navigation -->
-    <nav id="navbar" class="nav">
-        <div class="nav-container">
-            <div class="nav-brand">
-                <img src="assets/logo-transparent.png" alt="Kinetix Works Logo" class="brand-logo">
-            </div>
-            <div class="nav-links">
-                <a href="#who" data-i18n="navWho">Who We Are</a>
-                <a href="#about" data-i18n="navAbout">About</a>
-                <a href="#services" data-i18n="navServices">Services</a>
-                <a href="#portfolio" data-i18n="navPortfolio">Portfolio</a>
-                <a href="#contact" data-i18n="navContact">Contact</a>
-            </div>
-            <div class="nav-actions">
-                <button id="langToggle" class="lang-toggle">ES</button>
-                <a href="#contact" class="btn btn-primary" data-i18n="navCTA">Contact Us</a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero dark-section">
-            <div class="video-background-container">
-                <!-- Fallback background color/gradient via CSS if video fails -->
-                <video autoplay loop muted playsinline class="video-background">
-                    <!-- Placeholder link to a stock industrial video. Real one to be swapped later -->
-                    <source src="https://assets.mixkit.co/videos/preview/mixkit-working-with-heavy-industrial-equipment-32128-large.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-                <div class="video-overlay"></div>
-            </div>
-            
-            <div class="hero-content container">
-                <h1 class="hero-headline" data-i18n="heroHeadline">Engineering That Gets Built.</h1>
-                <p class="hero-subheadline fade-up" data-i18n="heroSubhead">We design and deliver industrial food systems that move from concept to commissioning — faster, smarter, and fully executable. From single machines to complete plants.</p>
-                
-                <div class="hero-ctas fade-up delay-1">
-                    <a href="#contact" class="btn btn-primary btn-large" data-i18n="heroCTA1">Build Your Plant</a>
-                    <a href="#services" class="btn btn-outline-white btn-large" data-i18n="heroCTA2">Modernize Your Factory</a>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <span class="chevron down"></span>
-            </div>
-        </section>
-
-        <!-- Who We Work With -->
-        <section id="who" class="bg-white">
-            <div class="container">
-                <h2 class="section-heading text-center fade-up" data-i18n="whoHeading">For Plant Owners, Investors, and Factory Modernization Leaders.</h2>
-                
-                <div class="cards-grid-3 fade-up delay-1">
-                    <div class="card card-hover who-card">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Factory Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10l3-2v4l3-2v4l3-2v4l3-2V8a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2z"></path><line x1="17" y1="2" x2="17" y2="6"></line></svg>
-                        </div>
-                        <h3 data-i18n="whoCard1Title">Plant Owners</h3>
-                        <p data-i18n="whoCard1Desc">Scaling production, resolving bottlenecks, and building new lines to match market demand.</p>
-                    </div>
-
-                    <div class="card card-hover who-card">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Trend/Chart Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-                        </div>
-                        <h3 data-i18n="whoCard2Title">Investors</h3>
-                        <p data-i18n="whoCard2Desc">Developing new greenfield facilities and seeking reliable execution and CAPEX control.</p>
-                    </div>
-
-                    <div class="card card-hover who-card">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Gear/Settings Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-                        </div>
-                        <h3 data-i18n="whoCard3Title">Modernization Leaders</h3>
-                        <p data-i18n="whoCard3Desc">Upgrading aging lines for automation, efficiency, and energy optimization.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="bg-light">
-            <div class="container">
-                <div class="split-layout">
-                    <div class="split-image fade-up">
-                        <img src="assets/about-industrial.png" alt="Industrial spray dryer tower" class="cinematic-img">
-                    </div>
-                    <div class="split-content fade-up delay-1">
-                        <h2 data-i18n="aboutHeading">Execution First. Always.</h2>
-                        <p data-i18n="aboutP1">Founded on over 20 years of hands on engineering leadership in the food and beverage industry, Kinetix Works combines scientific rigor, industrial creativity, and real world execution.</p>
-                        <p data-i18n="aboutP2">We do not operate as a theoretical consultancy. We design systems that are fabricated, installed, commissioned, and optimized in live production environments.</p>
-                        
-                        <div class="stats-row">
-                            <div class="stat-item">
-                                <span class="stat-num counter" data-target="20">0</span><span class="stat-plus">+</span>
-                                <span class="stat-label" data-i18n="statYears">Years</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num counter" data-target="6">0</span><span class="stat-plus">+</span>
-                                <span class="stat-label" data-i18n="statInd">Industries</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num counter" data-target="100">0</span><span class="stat-plus">%</span>
-                                <span class="stat-label" data-i18n="statComm">Commissioning</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Our Advantage -->
-        <section id="advantage" class="bg-white">
-            <div class="container">
-                <div class="cards-grid-3 advantage-grid fade-up">
-                    <div class="advantage-col">
-                        <div class="massive-stat">10<span class="percent">%</span></div>
-                        <h3 data-i18n="adv1Title">Fast Delivery.</h3>
-                        <p data-i18n="adv1Desc">Integrated engineering reduces coordination delays and accelerates project timelines. Design, simulation, fabrication supervision, automation, and commissioning are aligned from day one.</p>
-                    </div>
-
-                    <div class="advantage-col">
-                        <div class="massive-stat">50<span class="percent">%</span></div>
-                        <h3 data-i18n="adv2Title">Innovation with Purpose.</h3>
-                        <p data-i18n="adv2Desc">We develop proprietary process improvements. Our redesigned evaporator for condensed milk improved energy performance by 10%. Our instant coffee technology preserves volatile aromas typically lost.</p>
-                    </div>
-
-                    <div class="advantage-col">
-                        <div class="massive-stat">40<span class="percent">%</span></div>
-                        <h3 data-i18n="adv3Title">Complete Engineering.</h3>
-                        <p data-i18n="adv3Desc">Process engineering, mechanical design, automation, utilities, and quality systems integration are executed as a single coordinated solution.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <section id="services" class="bg-light">
-            <div class="container">
-                <h2 class="section-heading text-center fade-up" data-i18n="servicesHeading">Our Services</h2>
-                
-                <div class="cards-grid-2 fade-up delay-1">
-                    <div class="service-card card card-hover">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Blueprint/Process Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                        </div>
-                        <h3 data-i18n="serv1Title">Process Engineering & Plant Design</h3>
-                        <p data-i18n="serv1Desc">Basic and detailed engineering for food processing facilities. Layout development, equipment specification, utilities integration, civil coordination, assembly supervision, and commissioning support.</p>
-                    </div>
-
-                    <div class="service-card card card-hover">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Machinery/Wrench Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-                        </div>
-                        <h3 data-i18n="serv2Title">Custom Machinery Design & Manufacturing</h3>
-                        <p data-i18n="serv2Desc">Design and fabrication supervision of mixers, cyclones, evaporators, spray dryers, extraction systems, tanks, and heat exchangers. Validated through calculation, CFD simulation, and structural analysis.</p>
-                    </div>
-
-                    <div class="service-card card card-hover">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Automation/Circuit Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="24" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
-                        </div>
-                        <h3 data-i18n="serv3Title">Automation & Control Systems</h3>
-                        <p data-i18n="serv3Desc">PLC programming, HMI development, SCADA systems, VFD and servo commissioning, and control panel engineering. Projects have reduced operating personnel by up to 40% and increased efficiency by 50%.</p>
-                    </div>
-
-                    <div class="service-card card card-hover">
-                        <div class="card-icon line-icon">
-                            <!-- SVG Optimize/Gauge Icon -->
-                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--electric-blue)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M6 20V10M18 20V4"></path></svg>
-                        </div>
-                        <h3 data-i18n="serv4Title">Factory Modernization & Optimization</h3>
-                        <p data-i18n="serv4Desc">Energy audits, process debottlenecking, automation retrofits, and performance optimization of existing plants to improve throughput, efficiency, and reliability.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio -->
-        <section id="portfolio" class="bg-white border-top">
-            <div class="container">
-                <h2 class="section-heading text-center fade-up" data-i18n="portfolioHeading">Selected Projects</h2>
-                
-                <div class="portfolio-grid fade-up delay-1">
-                    <div class="portfolio-card">
-                        <div class="portfolio-img-wrapper">
-                            <img src="assets/portfolio-dairy.png" alt="Dairy Processing Plant" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3 data-i18n="port1Title">Dairy Processing Line</h3>
-                            <span class="industry-tag" data-i18n="tagDairy">Dairy</span>
-                            <p data-i18n="port1Desc">Complete design and commissioning of a high-efficiency dairy processing line.</p>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card">
-                        <div class="portfolio-img-wrapper">
-                            <img src="assets/portfolio-coffee.png" alt="Instant Coffee System" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3 data-i18n="port2Title">Instant Coffee Extraction</h3>
-                            <span class="industry-tag" data-i18n="tagCoffee">Coffee</span>
-                            <p data-i18n="port2Desc">Innovative system preserving volatile aroma compounds typically lost in standard processes.</p>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card">
-                        <div class="portfolio-img-wrapper">
-                            <img src="assets/portfolio-condensed.png" alt="Condensed Milk Evaporators" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3 data-i18n="port3Title">Evaporator Retrofit</h3>
-                            <span class="industry-tag" data-i18n="tagMilk">Condensed Milk</span>
-                            <p data-i18n="port3Desc">Redesigned evaporator system yielding a 10% improvement in energy performance.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Philosophy -->
-        <section id="philosophy" class="bg-white">
-            <div class="container text-center">
-                <div class="philosophy-box fade-up">
-                    <h2 class="philosophical-quote" data-i18n="philQuote">"Built from First Principles.<br>Delivered in Steel and Code."</h2>
-                    <p class="philosophical-tagline" data-i18n="philTagline">Innovation that runs in production.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="bg-light">
-            <div class="container">
-                <div class="contact-layout fade-up">
-                    <div class="contact-info text-center">
-                        <h2 data-i18n="contactHeading">Let's Build Something.</h2>
-                        <p data-i18n="contactDesc" class="contact-desc">Ready to start your next project? Speak with our expert engineering team for a comprehensive feasibility consultation or a technical walkthrough of your existing facilities.</p>
-                    </div>
-                    
-                    <div class="contact-form-wrapper">
-                        <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="contact-form">
-                            <!-- Web3Forms Access Key (Placeholder for now) -->
-                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-                            
-                            <!-- Honeypot -->
-                            <input type="checkbox" name="botcheck" class="hidden-honeypot" style="display: none;">
-                            
-                            <div class="form-group">
-                                <label for="name" data-i18n="formName">Full Name</label>
-                                <input type="text" id="name" name="name" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="company" data-i18n="formCompany">Company</label>
-                                <input type="text" id="company" name="company">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="email" data-i18n="formEmail">Email Address</label>
-                                <input type="email" id="email" name="email" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="message" data-i18n="formMessage">Project Details / Message</label>
-                                <textarea id="message" name="message" rows="4" required></textarea>
-                            </div>
-                            
-                            <!-- Turnstile Widget (Placeholder data-sitekey) -->
-                            <div class="cf-turnstile" data-sitekey="0x4AAAAAACqPAgVk69WHGT5O" data-theme="light"></div>
-
-                            <button type="submit" class="btn btn-primary submit-btn" data-i18n="formSubmit">Send Message</button>
-                            
-                            <div id="result" class="form-result"></div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer dark-section">
-        <div class="container footer-container">
-            <div class="footer-left">
-                <img src="assets/logo-transparent.png" alt="Kinetix Works Logo" class="footer-logo">
-            </div>
-            <div class="footer-right">
-                <nav class="footer-nav">
-                    <a href="#who" data-i18n="navWho">Who We Are</a>
-                    <a href="#about" data-i18n="navAbout">About</a>
-                    <a href="#services" data-i18n="navServices">Services</a>
-                    <a href="#portfolio" data-i18n="navPortfolio">Portfolio</a>
-                </nav>
-                <p class="copyright">&copy; <span id="year">2026</span> Kinetix Works. <span data-i18n="footerRights">All rights reserved.</span></p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<a class="saltar" href="#resultados">Ir al contenido</a>
+<header class="barra"><a class="logo" href="#inicio"><span class="marca" role="img" aria-label="Kinetix Works" style="--logo:url(assets/logo-blanco.png)"></span></a>
+  <nav id="menu" aria-label="Menú"><a href="#proceso">Proceso</a><a href="#resultados">Resultados</a><a href="#servicios">Servicios</a><a href="#industrias">Industrias</a><a href="#proyectos">Proyectos</a></nav>
+  <div class="acciones"><a class="idioma" href="en/" lang="en" hreflang="en" aria-label="English">EN</a><a class="btn chico" href="#contacto">Hablemos</a>
+  <button class="hamb" aria-label="Menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div></header>
+<main>
+<section class="portada" id="inicio">
+  <div class="dicho"><h1>Ingeniería que se construye</h1><p>Diseñamos y entregamos sistemas industriales para alimentos, del concepto a la puesta en marcha. Desde una máquina hasta la planta completa.</p><div class="botones"><a class="btn" href="#contacto">Construir mi planta</a><a class="btn linea" href="#servicios">Modernizar mi fábrica</a></div></div>
+  <div class="vista"><div class="disco" aria-hidden="true"><div><img class="act" src="assets/cafe.webp" alt="" width="900" height="1117"><img src="assets/lacteos.webp" alt="" width="900" height="1117"><img src="assets/frutas.webp" alt="" width="900" height="1117"><img src="assets/aceites.webp" alt="" width="900" height="1117"></div></div>
+    <div class="productos" role="group" aria-label="Elige el producto"><button type="button" data-g="cafe" aria-pressed="true">Café</button><button type="button" data-g="leche" aria-pressed="false">Leche</button><button type="button" data-g="frutas" aria-pressed="false">Frutas</button><button type="button" data-g="aceite" aria-pressed="false">Aceite</button></div></div>
+  <button type="button" class="mover"><span class="si">Activar animaciones</span><span class="no">Detener animaciones</span></button>
+</section>
+<div class="proceso" id="proceso">
+  <div class="lienzo"><canvas aria-hidden="true"></canvas><div class="rotulos" aria-hidden="true"><span data-ancla="atomizador">Atomizador</span><span data-ancla="distribuidor">Distribuidor de aire</span><span data-ancla="camara">Cámara de secado</span><span data-ancla="ciclon">Ciclón</span><span data-ancla="valvula">Válvula rotativa</span><span data-ancla="calentador">Calentador de aire</span></div>
+    <div class="rotulos lecturas" aria-hidden="true"><span data-ancla="entrada">Aire de entrada <b></b></span><span data-ancla="salida">Aire de salida <b></b></span><span data-ancla="humedad">Humedad <b></b></span></div>
+    <ol class="pasos" aria-hidden="true"><li>Plano</li><li>Cálculo</li><li>Simulación</li><li>Fabricación</li><li>Automatización</li><li>Producción</li></ol><p class="nota3d">Modelo ilustrativo de un secador por aspersión</p></div>
+  <div class="etapas"><section class="etapa" data-etapa="0"><div class="etapa-in"><div class="etapa-txt">
+      <h2>Se dibuja</h2>
+      <p>Toda máquina empieza como una línea: qué entra, qué sale y qué tiene que pasar en el medio.</p>
+      
+      
+      
+    </div></div></section><section class="etapa" data-etapa="1"><div class="etapa-in"><div class="etapa-txt">
+      <h2>Se calcula</h2>
+      <p>Cada equipo empieza en los balances de masa y energía. El tamaño sale del proceso, no de un catálogo.</p>
+      <div class="formula"><b>Nu = 2 + 0,6 Re<sup>1/2</sup> Pr<sup>1/3</sup></b><small>Ranz–Marshall: transferencia de calor hacia una gota que se seca</small></div>
+      
+      
+    </div></div></section><section class="etapa" data-etapa="2"><div class="etapa-in"><div class="etapa-txt">
+      <h2>Se simula</h2>
+      <p>Vemos por dónde va el aire antes de cortar una lámina. Corregir un modelo cuesta horas; corregir acero cuesta semanas.</p>
+      
+      <div class="escala"><i></i><span>lento</span><span>rápido</span></div>
+      
+    </div></div></section><section class="etapa" data-etapa="3"><div class="etapa-in"><div class="etapa-txt">
+      <h2>Se fabrica</h2>
+      <p>Planos de taller, soldadura, montaje y tableros bajo una sola dirección. Lo que se dibuja es lo que se arma.</p>
+      
+      
+      
+    </div></div></section><section class="etapa" data-etapa="4"><div class="etapa-in"><div class="etapa-txt">
+      <h2 class="largo">Se automatiza</h2>
+      <p>La torre se mide y se corrige sola. El operador supervisa, no persigue válvulas.</p>
+      
+      
+      <ul class="lazo"><li class="act">Humedad en su punto</li><li>Entra producto más húmedo</li><li>El control sube el aire caliente y frena la alimentación</li></ul><small>Valores ilustrativos</small>
+    </div></div></section><section class="etapa" data-etapa="5"><div class="etapa-in"><div class="etapa-txt">
+      <h2>Arranca</h2>
+      <p>El trabajo no termina en los planos. Termina con la planta produciendo.</p>
+      
+      
+      
+    </div></div></section></div>
+</div>
+<section class="manifiesto"><p data-palabras>No somos una consultoría teórica. Diseñamos sistemas que se fabrican, se instalan, se ponen en marcha y se optimizan en <em>plantas reales.</em></p></section>
+<section class="resultados" id="resultados"><div class="cont"><div class="cab ap"><h2>Medido en planta</h2><p>Resultados de proyectos industriales en operación.</p></div></div><ul class="silos"><li class="silo" style="--v:50"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V7C14 6 26 2 41 -3C49 -6 55 -5 63 -1C76 5 88 8 100 9V100Z"/></svg>
+    <p class="cifra">+<span data-cuenta="50">50</span> %</p><h3>Más eficiencia de secado</h3><p>En una línea de secado por aspersión existente.</p></li><li class="silo" style="--v:40"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V7C14 6 26 2 41 -3C49 -6 55 -5 63 -1C76 5 88 8 100 9V100Z"/></svg>
+    <p class="cifra">−<span data-cuenta="40">40</span> %</p><h3>Menos carga operativa</h3><p>Reducción de personal de operación gracias a la automatización.</p></li><li class="silo" style="--v:10"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V7C14 6 26 2 41 -3C49 -6 55 -5 63 -1C76 5 88 8 100 9V100Z"/></svg>
+    <p class="cifra">−<span data-cuenta="10">10</span> %</p><h3>Menos energía</h3><p>Con un evaporador propio para leche condensada, frente al convencional.</p></li></ul></section>
+<section class="servicios" id="servicios"><div class="cont"><h2 class="ap">Un solo equipo, de la primera ecuación al último cable</h2></div>
+  <article class="lamina" style="--i:0"><div class="lam-txt"><h3>Ingeniería de procesos y diseño de planta</h3><p>Ingeniería básica y de detalle, distribución de planta, especificación de equipos, servicios industriales, coordinación civil y puesta en marcha.</p><ul><li>Balances</li><li>P&ID</li><li>Distribución</li><li>Servicios</li></ul></div>
+    <div class="lam-dib"><svg viewBox="0 0 520 360" fill="none" aria-hidden="true"><path class="f" d="M120 222V296H176 M212 280H300V262 M300 120V70H400V112 M400 250V306H486 M34 84H70"/><path class="t " pathLength="1" d="M70 92Q70 66 120 66T170 92V190Q170 222 120 222T70 190Z"/><path class="t " pathLength="1" d="M70 150q12 -9 25 0t25 0t25 0t25 0"/><path class="t " pathLength="1" d="M120 40V176 M98 176h44 M108 26h24v14h-24z"/><path class="t " pathLength="1" d="M176 296a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"/><path class="t " pathLength="1" d="M194 278H212 M183 310L172 326H216L205 310"/><path class="t " pathLength="1" d="M270 120h60v142h-60z"/><path class="t " pathLength="1" d="M330 142H290l14 14l-28 18l28 18l-28 18l28 18h26"/><path class="t " pathLength="1" d="M366 130Q366 112 400 112T434 130V206L408 250H392L366 206Z"/><path class="t " pathLength="1" d="M366 206H434"/><path class="t " pathLength="1" d="M239 271v18l26 -18v18z M252 280v-15 M244 265h16"/><path class="t " pathLength="1" d="M337 61v18l26 -18v18z M350 70v-15 M342 55h16"/><path class="t " pathLength="1" d="M433 297v18l26 -18v18z M446 306v-15 M438 291h16"/><path class="t " pathLength="1" d="M453 120a17 17 0 1 0 34 0a17 17 0 1 0 -34 0"/><path class="t " pathLength="1" d="M453 120H434"/><text x="470" y="125">TC</text><path class="t " pathLength="1" d="M219 150a17 17 0 1 0 34 0a17 17 0 1 0 -34 0"/><path class="t " pathLength="1" d="M253 150H270"/><text x="236" y="155">TT</text><path class="p" d="M236 133V96H470V103"/></svg></div></article><article class="lamina" style="--i:1"><div class="lam-txt"><h3>Maquinaria a la medida</h3><p>Evaporadores, secadores, extractores, mezcladores, ciclones, tanques e intercambiadores. Validados con cálculo, CFD y análisis estructural antes de fabricar.</p><ul><li>CFD</li><li>Análisis estructural</li><li>Planos de taller</li><li>Fabricación</li></ul></div>
+    <div class="lam-dib"><svg viewBox="0 0 520 360" fill="none" aria-hidden="true"><path class="f" d="M172 60V134Q180 226 200 200T240 160T280 200T320 160T344 226V300"/><path class="t " pathLength="1" d="M126 130H394V230H126Z"/><path class="t " pathLength="1" d="M112 116h14v128h-14z M394 116h14v128h-14z"/><path class="t " pathLength="1" d="M112 130H92Q58 130 58 180T92 230H112"/><path class="t " pathLength="1" d="M408 130H428Q462 130 462 180T428 230H408"/><path class="t fino" pathLength="1" d="M126 142.0H394"/><path class="t fino" pathLength="1" d="M126 157.2H394"/><path class="t fino" pathLength="1" d="M126 172.4H394"/><path class="t fino" pathLength="1" d="M126 187.6H394"/><path class="t fino" pathLength="1" d="M126 202.8H394"/><path class="t fino" pathLength="1" d="M126 218.0H394"/><path class="t " pathLength="1" d="M160 134V200"/><path class="t " pathLength="1" d="M200 226V160"/><path class="t " pathLength="1" d="M240 134V200"/><path class="t " pathLength="1" d="M280 226V160"/><path class="t " pathLength="1" d="M320 134V200"/><path class="t " pathLength="1" d="M360 226V160"/><path class="t " pathLength="1" d="M158 130V74H186V130 M150 74H194V64H150Z"/><path class="t " pathLength="1" d="M330 230V286H358V230 M322 286H366V296H322Z"/><path class="t " pathLength="1" d="M150 230V262H190V230 M250 230V262H290V230 M130 262H310"/><path class="p" d="M126 106V32 M394 106V32"/><path class="t fino" pathLength="1" d="M126 40H394 M134 35L126 40L134 45 M386 35L394 40L386 45"/><text x="260" y="33">L</text><path class="p" d="M470 130H502 M470 230H502"/><path class="t fino" pathLength="1" d="M494 130V230 M489 138L494 130L499 138 M489 222L494 230L499 222"/><text x="480" y="185">D</text></svg></div></article><article class="lamina" style="--i:2"><div class="lam-txt"><h3>Automatización y control</h3><p>Tableros, PLC, HMI y SCADA, variadores y servos, redes industriales y puesta a punto con la máquina en marcha.</p><ul><li>PLC</li><li>HMI y SCADA</li><li>Variadores</li><li>Tableros</li></ul></div>
+    <div class="lam-dib"><svg viewBox="0 0 520 360" fill="none" aria-hidden="true"><path class="t grueso" pathLength="1" d="M60 30V330 M470 30V330"/><path class="t " pathLength="1" d="M60 80H120M138 80H210M228 80H300M318 80H402M434 80H470"/><path class="energia" style="--i:0" d="M60 80H470"/><path class="t " pathLength="1" d="M120 65V95 M138 65V95"/><path class="t " pathLength="1" d="M210 65V95 M228 65V95 M205 97L233 63"/><path class="t " pathLength="1" d="M300 65V95 M318 65V95"/><path class="t " pathLength="1" d="M409 63q-14 17 0 34 M427 63q14 17 0 34"/><path class="t " pathLength="1" d="M90 80V130H120 M138 130H170V80"/><path class="t " pathLength="1" d="M120 115V145 M138 115V145"/><path class="t " pathLength="1" d="M60 200H120M138 200H210M228 200H402M434 200H470"/><path class="energia" style="--i:1" d="M60 200H470"/><path class="t " pathLength="1" d="M120 185V215 M138 185V215"/><path class="t " pathLength="1" d="M210 185V215 M228 185V215"/><path class="t " pathLength="1" d="M409 183q-14 17 0 34 M427 183q14 17 0 34"/><path class="t " pathLength="1" d="M60 290H120M138 290H210M228 290H300M318 290H402M434 290H470"/><path class="energia" style="--i:2" d="M60 290H470"/><path class="t " pathLength="1" d="M120 275V305 M138 275V305"/><path class="t " pathLength="1" d="M210 275V305 M228 275V305 M205 307L233 273"/><path class="t " pathLength="1" d="M300 275V305 M318 275V305"/><path class="t " pathLength="1" d="M409 273q-14 17 0 34 M427 273q14 17 0 34"/><text x="129" y="54">X1</text><text x="219" y="54">X2</text><text x="309" y="54">X3</text><text x="418" y="54">Y1</text><text x="129" y="174">Y1</text><text x="219" y="174">T1</text><text x="418" y="174">Y2</text><text x="129" y="264">Y2</text><text x="219" y="264">X4</text><text x="309" y="264">T2</text><text x="418" y="264">Y3</text></svg></div></article><article class="lamina" style="--i:3"><div class="lam-txt"><h3>Modernización y optimización de fábricas</h3><p>Auditorías energéticas, eliminación de cuellos de botella y automatización de líneas que todavía tienen mucho por dar.</p><ul><li>Energía</li><li>Cuellos de botella</li><li>Automatización</li><li>Rendimiento</li></ul></div>
+    <div class="lam-dib"><svg viewBox="0 0 520 360" fill="none" aria-hidden="true"><path class="f" d="M90 24V60 M90 104V128H150V146 M206 196V226H300V250H330"/><path class="t grueso" pathLength="1" d="M40 40H268V320H40Z"/><path class="t fino" pathLength="1" d="M52 82H256 M52 170H120 M52 256H256"/><path class="t " pathLength="1" d="M64 60h26v44h-26z M73 74h8v14h-8z"/><path class="t " pathLength="1" d="M98 60h26v44h-26z M107 74h8v14h-8z"/><path class="t " pathLength="1" d="M58 146h44v50h-44z M66 158h28 M66 184h28"/><path class="t " pathLength="1" d="M130 132h112v72h-112z"/><path class="t " pathLength="1" d="M142 142h48v24h-48z"/><text x="166" y="160">60.0</text><path class="t " pathLength="1" d="M209 154a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path class="t " pathLength="1" d="M142 180h12 M162 180h12 M182 180h12 M202 180h12"/><path class="t fino" pathLength="1" d="M60 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M81 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M102 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M123 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M144 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M165 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M186 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M207 268h15v20h-15z"/><path class="t fino" pathLength="1" d="M228 268h15v20h-15z"/><path class="t " pathLength="1" d="M330 210H452V290H330Z"/><path class="t fino" pathLength="1" d="M346 214V286"/><path class="t fino" pathLength="1" d="M363 214V286"/><path class="t fino" pathLength="1" d="M380 214V286"/><path class="t fino" pathLength="1" d="M397 214V286"/><path class="t fino" pathLength="1" d="M414 214V286"/><path class="t fino" pathLength="1" d="M431 214V286"/><path class="t " pathLength="1" d="M452 222Q474 222 474 250T452 278"/><path class="t " pathLength="1" d="M330 242H304V258H330"/><path class="t " pathLength="1" d="M344 290L334 312H372L364 290 M420 290L412 312H450L440 290"/><path class="t " pathLength="1" d="M370 210V192H412V210"/><path class="p giro" d="M270 250a34 34 0 1 0 68 0a34 34 0 1 0 -68 0"/></svg></div></article>
+</section>
+<section class="industrias" id="industrias"><h2 class="cont ap">Lo que pasa por nuestras máquinas</h2>
+  <div class="tiras"><button type="button" class="tira act" aria-pressed="true"><img src="assets/cafe.webp" alt="" loading="lazy" width="900" height="1125"><span>Café</span></button><button type="button" class="tira" aria-pressed="false"><img src="assets/lacteos.webp" alt="" loading="lazy" width="900" height="1125"><span>Lácteos</span></button><button type="button" class="tira" aria-pressed="false"><img src="assets/condensada.webp" alt="" loading="lazy" width="900" height="1125"><span>Leche condensada</span></button><button type="button" class="tira" aria-pressed="false"><img src="assets/aceites.webp" alt="" loading="lazy" width="900" height="1125"><span>Aceites</span></button><button type="button" class="tira" aria-pressed="false"><img src="assets/confiteria.webp" alt="" loading="lazy" width="900" height="1125"><span>Confitería</span></button><button type="button" class="tira" aria-pressed="false"><img src="assets/frutas.webp" alt="" loading="lazy" width="900" height="1125"><span>Frutas y especias</span></button></div>
+  <div class="cinta "><ul><li>Secadores por aspersión</li><li>Evaporadores de película</li><li>Intercambiadores de calor</li><li>Extractores sólido–líquido</li><li>Ciclones</li><li>Torres de destilación</li></ul><ul aria-hidden="true"><li>Secadores por aspersión</li><li>Evaporadores de película</li><li>Intercambiadores de calor</li><li>Extractores sólido–líquido</li><li>Ciclones</li><li>Torres de destilación</li></ul></div><div class="cinta rev"><ul><li>Recuperación de aromas</li><li>Mezcladores</li><li>Transporte neumático</li><li>Sistemas de vacío</li><li>Tanques a presión</li></ul><ul aria-hidden="true"><li>Recuperación de aromas</li><li>Mezcladores</li><li>Transporte neumático</li><li>Sistemas de vacío</li><li>Tanques a presión</li></ul></div></section>
+<section class="proyectos" id="proyectos"><div class="cont"><h2 class="ap">Construido y en marcha</h2>
+  <article class="proy ap"><h3>Evaporador para leche condensada</h3><dl><div><dt>Reto</dt><dd>Los evaporadores convencionales forman espuma y gastan más vapor.</dd></div><div><dt>Solución</dt><dd>Un diseño propio, higiénico, con control de viscosidad por válvula.</dd></div><div><dt>Resultado</dt><dd>Alrededor de 10 % menos energía y mucha menos espuma.</dd></div></dl></article><article class="proy ap"><h3>Café soluble a baja temperatura</h3><dl><div><dt>Reto</dt><dd>El proceso convencional pierde los aromas más delicados.</dd></div><div><dt>Solución</dt><dd>Extracción, evaporación y secado integrados, con menos temperatura y menos tiempo.</dd></div><div><dt>Resultado</dt><dd>Un café soluble que conserva sus aromas. Hoy en producción.</dd></div></dl></article><article class="proy ap"><h3>Secador por aspersión</h3><dl><div><dt>Reto</dt><dd>Llevar una cámara de acero inoxidable del plano a la operación.</dd></div><div><dt>Solución</dt><dd>Fabricación en taller, izaje, montaje, instrumentación y control.</dd></div><div><dt>Resultado</dt><dd>Entregado y ajustado a la especificación del producto.</dd></div></dl></article></div></section>
+<section class="contacto" id="contacto"><div class="cont dos"><div class="ap"><h2>¿Qué vamos a construir?</h2><p>Cuéntanos qué produces, qué te frena o qué quieres montar. Con eso basta para empezar.</p></div>
+  <form class="ap" action="https://api.web3forms.com/submit" method="POST" data-clave="" data-turnstile="0x4AAAAAACqPAgVk69WHGT5O" data-msj='{"enviando":"Enviando…","ok":"Mensaje enviado. Te responderemos por correo.","error":"No se pudo enviar. Tu mensaje sigue aquí: inténtalo de nuevo.","falta":"El formulario todavía no está conectado. Tu mensaje no se envió."}'>
+    <input type="hidden" name="access_key" value=""><input type="checkbox" name="botcheck" class="trampa" tabindex="-1" aria-hidden="true">
+    <label>Nombre<input name="name" autocomplete="name" required></label><label>Empresa<input name="company" autocomplete="organization"></label>
+    <label class="todo">Correo electrónico<input type="email" name="email" autocomplete="email" required></label><label class="todo">Tu proyecto<textarea name="message" rows="4" required></textarea></label>
+    <div class="turnstile todo"></div><button class="btn todo">Enviar</button><p class="estado todo" role="status"></p></form></div></section>
+</main>
+<footer class="pie"><svg class="rueda" viewBox="61 61 478 478" aria-hidden="true"><path d="M377 73A239 239 0 0 0 127 465L285 310A31 31 0 0 1 310 262ZM443 109A239 239 0 0 1 498 166L336 275A31 31 0 0 0 327 267ZM525 219A239 239 0 0 1 483 454L336 310A31 31 0 0 0 341 291ZM381 525A239 239 0 0 1 235 530L301 322A31 31 0 0 0 318 323Z"/></svg><div class="cont"><p class="lema">Construido desde los principios. Entregado en acero y código.</p><div class="pie-f"><span class="marca" role="img" aria-label="Kinetix Works" style="--logo:url(assets/logo-blanco.png)"></span><p>© 2026 Kinetix Works. Todos los derechos reservados.</p></div></div></footer>
+</body></html>
